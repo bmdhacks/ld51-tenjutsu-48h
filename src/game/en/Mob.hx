@@ -26,7 +26,9 @@ class Mob extends Entity {
 		lockAiS(1);
 
 		spr.set(Assets.entities);
-		outline.color = Assets.black();
+		outline = new dn.heaps.filter.PixelOutline(Assets.black());
+		outline.bottom = false;
+		spr.filter = outline;
 
 		spr.anim.registerStateAnim(D.ent.mFly, 10.2, ()->!onGround);
 		spr.anim.registerStateAnim(D.ent.mLay, 10.1, ()->isLayingDown());
@@ -111,7 +113,7 @@ class Mob extends Entity {
 			bumpAwayFrom(lastDmgSource, 0.3);
 			dz = R.around(0.15);
 		}
-		outline.enable = false;
+		if (outline != null) outline.enable = false;
 		circularWeightBase = 0;
 		// for(e in ALL)
 		// 	if( e!=this && e.isAlive() )

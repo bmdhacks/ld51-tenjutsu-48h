@@ -2,6 +2,7 @@
 
 -lib castle
 -lib heaps
+-lib hlopenal
 -lib hscript
 -lib deepnightLibs
 -lib ldtk-haxe-api

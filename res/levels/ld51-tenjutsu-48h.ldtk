@@ -2488,9 +2488,9 @@
 							"defUid": 52,
 							"px": [280,112],
 							"fieldInstances": [
-								{ "__identifier": "text", "__type": "String", "__value": "SPACE to attack\nCONTROL to dodge", "__tile": null, "defUid": 54, "realEditorValues": [{
+								{ "__identifier": "text", "__type": "String", "__value": "(A) to attack\n(B) to dodge", "__tile": null, "defUid": 54, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["SPACE to attack\\nCONTROL to dodge"]
+									"params": ["(A) to attack\\n(B) to dodge"]
 								}] },
 								{ "__identifier": "pivotX", "__type": "Float", "__value": 0.5, "__tile": null, "defUid": 57, "realEditorValues": [null] },
 								{ "__identifier": "pivotY", "__type": "Float", "__value": 0.5, "__tile": null, "defUid": 58, "realEditorValues": [null] },
@@ -3440,9 +3440,9 @@
 							"defUid": 52,
 							"px": [88,48],
 							"fieldInstances": [
-								{ "__identifier": "text", "__type": "String", "__value": "Use ARROWS to move", "__tile": null, "defUid": 54, "realEditorValues": [{
+								{ "__identifier": "text", "__type": "String", "__value": "Use D-Pad to move", "__tile": null, "defUid": 54, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["Use ARROWS to move"]
+									"params": ["Use D-Pad to move"]
 								}] },
 								{ "__identifier": "pivotX", "__type": "Float", "__value": 0.5, "__tile": null, "defUid": 57, "realEditorValues": [null] },
 								{ "__identifier": "pivotY", "__type": "Float", "__value": 0, "__tile": null, "defUid": 58, "realEditorValues": [{ "id": "V_Float", "params": [0] }] },
@@ -7445,9 +7445,9 @@
 							"defUid": 52,
 							"px": [136,48],
 							"fieldInstances": [
-								{ "__identifier": "text", "__type": "String", "__value": "Stuck? [R] to RESTART.", "__tile": null, "defUid": 54, "realEditorValues": [{
+								{ "__identifier": "text", "__type": "String", "__value": "Stuck? [select] to RESTART.", "__tile": null, "defUid": 54, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["Stuck? [R] to RESTART."]
+									"params": ["Stuck? [select] to RESTART."]
 								}] },
 								{ "__identifier": "pivotX", "__type": "Float", "__value": 0.5, "__tile": null, "defUid": 57, "realEditorValues": [] },
 								{ "__identifier": "pivotY", "__type": "Float", "__value": 1, "__tile": null, "defUid": 58, "realEditorValues": [{ "id": "V_Float", "params": [1] }] },
@@ -8525,9 +8525,9 @@
 							"defUid": 52,
 							"px": [104,112],
 							"fieldInstances": [
-								{ "__identifier": "text", "__type": "String", "__value": "Remember: hit CONTROL to dodge!", "__tile": null, "defUid": 54, "realEditorValues": [{
+								{ "__identifier": "text", "__type": "String", "__value": "Remember: hit B to dodge!", "__tile": null, "defUid": 54, "realEditorValues": [{
 									"id": "V_String",
-									"params": ["Remember: hit CONTROL to dodge!"]
+									"params": ["Remember: hit B to dodge!"]
 								}] },
 								{ "__identifier": "pivotX", "__type": "Float", "__value": 0.5, "__tile": null, "defUid": 57, "realEditorValues": [] },
 								{ "__identifier": "pivotY", "__type": "Float", "__value": 0, "__tile": null, "defUid": 58, "realEditorValues": [{ "id": "V_Float", "params": [0] }] },

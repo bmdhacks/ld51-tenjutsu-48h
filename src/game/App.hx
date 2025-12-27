@@ -218,9 +218,14 @@ class App extends dn.Process {
         #end
 
 		crt = new dn.heaps.filter.Crt(2,White,0.3);
-		scene.filter = crt;
 		crt.autoUpdateSize = ()->Const.SCALE;
 		crt.vignetting = 1;
+		#if sys
+		if( Sys.getEnv("TENJUTSU_CRT_DISABLED") != "1" )
+			scene.filter = crt;
+		#else
+		scene.filter = crt;
+		#end
 
 		// Sound manager (force manager init on startup to avoid a freeze on first sound playback)
 		hxd.snd.Manager.get();

@@ -268,9 +268,10 @@ class Entity {
 		spr.colorMatrix = colorMatrix;
 		spr.setCenterRatio(pivotX, pivotY);
 
-		outline = new dn.heaps.filter.PixelOutline( Assets.black() );
-		outline.bottom = false;
-		spr.filter = outline;
+		// PERF: disabled outline filter - was creating 100+ filter passes per frame
+		// outline = new dn.heaps.filter.PixelOutline( Assets.black() );
+		// outline.bottom = false;
+		// spr.filter = outline;
 
 		if( ui.Console.ME.hasFlag("bounds") )
 			enableDebugBounds();
@@ -858,8 +859,10 @@ class Entity {
         spr.scaleY = sprScaleY * sprSquashY;
 		spr.visible = entityVisible;
 
-		outline.alpha = isDarkened ? 0.2 : 1;
-		outline.bottom = !onGround;
+		if (outline != null) {
+			outline.alpha = isDarkened ? 0.2 : 1;
+			outline.bottom = !onGround;
+		}
 
 		lifeBar.x = Std.int( sprX - lifeBar.width*0.5 );
 		lifeBar.y = Std.int( sprY + zOffsetPx - hei*sprScaleY - lifeBar.height - 1 );

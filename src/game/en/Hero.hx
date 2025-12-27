@@ -18,6 +18,9 @@ class Hero extends Entity {
 		initLife(3);
 
 		spr.set(Assets.entities);
+		outline = new dn.heaps.filter.PixelOutline(Assets.black());
+		outline.bottom = false;
+		spr.filter = outline;
 
 		spr.anim.registerStateAnim(D.ent.kFly, 10.2, ()->!onGround && !isAlive());
 		spr.anim.registerStateAnim(D.ent.kLay, 10.1, ()->isLayingDown());

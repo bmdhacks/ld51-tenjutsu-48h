@@ -15,7 +15,7 @@ class Bullet extends Entity {
 		dy = Math.sin(ang)*speed;
 		frict = 1;
 
-		outline.enable = false;
+		if (outline != null) outline.enable = false;
 
 		spr.set(Assets.entities);
 		spr.anim.playAndLoop(D.ent.bullet);

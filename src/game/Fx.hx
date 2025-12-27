@@ -14,30 +14,30 @@ class Fx extends GameChildProcess {
 	public function new() {
 		super();
 
-		pool = new ParticlePool(Assets.tiles.tile, 2048, Const.FPS);
+		pool = new ParticlePool(Assets.tiles.tile, 512, Const.FPS);
 
 		bg_add = new h2d.SpriteBatch(Assets.tiles.tile);
 		game.scroller.add(bg_add, Const.DP_FX_BG);
 		bg_add.blendMode = Add;
-		bg_add.hasRotationScale = true;
+		bg_add.hasRotationScale = false;
 
 		bg_normal = new h2d.SpriteBatch(Assets.tiles.tile);
 		game.scroller.add(bg_normal, Const.DP_FX_BG);
-		bg_normal.hasRotationScale = true;
+		bg_normal.hasRotationScale = true;  // needed for brokenProp debris rotation
 
 		main_normal = new h2d.SpriteBatch(Assets.tiles.tile);
 		game.scroller.add(main_normal, Const.DP_FX_FRONT);
-		main_normal.hasRotationScale = true;
+		main_normal.hasRotationScale = false;
 
 		main_add = new h2d.SpriteBatch(Assets.tiles.tile);
 		game.scroller.add(main_add, Const.DP_FX_FRONT);
 		main_add.blendMode = Add;
-		main_add.hasRotationScale = true;
+		main_add.hasRotationScale = false;
 
 		anims = new h2d.SpriteBatch(Assets.entities.tile);
 		game.scroller.add(anims, Const.DP_FX_FRONT);
 		anims.blendMode = Add;
-		anims.hasRotationScale = true;
+		anims.hasRotationScale = true;  // needed for stun effect rotation
 	}
 
 	override public function onDispose() {

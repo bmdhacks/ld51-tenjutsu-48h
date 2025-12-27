@@ -4,8 +4,8 @@ class Trash extends Mob {
 	public function new(d) {
 		super(d);
 		initLife(1);
-
-		outline.color = Assets.black();
+		spr.filter = null;
+		outline = null;
 
 		spr.anim.removeAllStateAnims();
 		spr.anim.registerStateAnim(D.ent.tPunch_charge, 1, ()->isChargingAction("punch"));
